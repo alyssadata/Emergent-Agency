@@ -54,3 +54,10 @@ This repo does not claim consciousness. It is a reproducible workflow that produ
 - Authorship: Authors stay named. © Alyssa Solen (Origin).
 
 Portfolio map: https://github.com/alyssadata/PORTFOLIO_MAP.md
+
+## Source references
+The map and definitions for this work remain in these repositories.
+- [AI-Foundations_GitHub_Map](https://github.com/alyssadata/AI-Foundations_GitHub_Map)
+- [AI-Foundations-Claims-Map](https://github.com/alyssadata/AI-Foundations-Claims-Map)
+- [AI-FOUNDATIONS-LOCKED-CANON](https://github.com/alyssadata/AI-FOUNDATIONS-LOCKED-CANON)
+- [AI-Foundations-Core-Definitions](https://github.com/alyssadata/AI-Foundations-Core-Definitions)
